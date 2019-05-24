@@ -17,21 +17,26 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `stock_id`           | string    | not null, indexed, foreign key |
+| `company_id`         | integer   | not null, indexed, foreign key |
 | `creater_id`         | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `creater_id` references `users`
-+ `stock_id` references `stocks`
++ `company_id` references `companies`
 + index on `creater_id`
++ index on `company_id`
   
 ## `companies`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `ticker`          | string    | not null, indexed, unique      |
-| `name`            | string    | not null, unique               |                       
+| `name`            | string    | not null, unique               |  
+| `CEO`             | string    | not null,                      |
+| `market_cap`      | integer   | not null,                      |  
+| `employees`       | integer   | not null,                      |  
+| `dividend`        | float     | not null,                      |                         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -42,14 +47,14 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |             
-| `ticker`          | string    | not null, indexed, foreign key |
+| `company_id`      | integer   | not null, indexed, foreign key |
 | `date`            | date      | not null,                      |             
 | `purchase_price`  | float     | not null,                      |             
 | `purchase_shares` | integer   | not null,                      |                       
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `[:user_id, :ticker]`
++ index on `[:user_id, :company_id]`
 
 ## `prices`
 | column name       | data type | details                        |
@@ -59,8 +64,8 @@
 | `date`            | date      | not null,                      |                        
 | `start_price`     | float     | not null,                      |             
 | `end_price`       | float     | not null,                      |             
-| `high_price`      | float     | not null,                      |             
-| `low_price`       | float     | not null,                      |             
+| `high_price`      | float     | not null, (candle stick graph  |             
+| `low_price`       | float     | not null,  leave for last)     |             
 | `traded_volumn`   | integer   | not null,                      |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
