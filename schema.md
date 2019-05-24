@@ -65,7 +65,7 @@
 | `start_price`     | float     | not null,                      |             
 | `end_price`       | float     | not null,                      |             
 | `high_price`      | float     | not null, (candle stick graph  |             
-| `low_price`       | float     | not null,  leave for last)     |             
+| `low_price`       | float     | not null,     leave for last)  |             
 | `traded_volumn`   | integer   | not null,                      |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
