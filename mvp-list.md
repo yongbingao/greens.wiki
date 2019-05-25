@@ -1,6 +1,6 @@
 # MVP List
 
-Greens, a Robinhood clone, is a platform where users can create their own portfolio of stocks, search for stocks and create custom watchlists.
+Green, a Robinhood clone, is a platform where users can create their own portfolio of stocks, search for stocks and create custom watchlists.
 
 ### 1. Hosting on Heroku (05/28/2019)
 
