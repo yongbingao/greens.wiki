@@ -4,7 +4,7 @@
       1: {
         id: 1,
         username: "MoneyMaker",
-        watchlist: 4,
+        watchlist: [4, 5, 7],
         transactions: [1, 3] 
       }
     },
@@ -12,22 +12,34 @@
       1: {
         id: 1,
         ticker: APPL,
-        share: 100,
-        purchase_price: 175.63,
         purchase_date: 04/20/2019 
+        purchased_share: 100,
+        purchase_price: 175.63,
+        average_price: 175.63,
+        net_share: 100
       },
       3: {
         id: 3,
         ticker: GOOG,
+        purchase_date: 05/01/2019,
         share: 30,
         purchase_price: 1120.32,
-        purchase_date: 05/01/2019
+        average_price: 1112.20,
+        net_share: 50
       }
     }
     watchlist: {
       4: {
         id: 4,
-        tickers: [GOOG, NFLX, MSFT] 
+        company_id: 1
+      },
+      5: {
+        id: 5,
+        company_id: 15
+      },      
+      7: {
+        id: 7,
+        company_id: 19
       }
     },
     companies: {
