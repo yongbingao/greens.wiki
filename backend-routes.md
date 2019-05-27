@@ -22,7 +22,7 @@
 
 ### `companies`
 + `GET /api/companies/:watchlist_id` - get a company
-+ `SHOW /api/companies/:company_id - show a company 
++ `SHOW /api/companies/:company_id` - show a company 
 + `POST /api/companies/` - create a company
 + `PATCH /api/companies/:watchlist_id` - edit a company's info
 + `DELETE /api/companies/:watchlist_id` - delete a company
