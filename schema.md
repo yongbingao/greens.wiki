@@ -50,7 +50,9 @@
 | `company_id`      | integer   | not null, foreign key          |
 | `date`            | date      | not null,                      |             
 | `purchase_price`  | float     | not null,                      |             
-| `purchase_shares` | integer   | not null,                      |                       
+| `purchase_shares` | integer   | not null,                      |
+| `average_price`   | float     | not null,                      |             
+| `net_shares`      | integer   | not null,                      |                        
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
