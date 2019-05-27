@@ -47,7 +47,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |             
-| `company_id`      | integer   | not null, indexed, foreign key |
+| `company_id`      | integer   | not null, foreign key          |
 | `date`            | date      | not null,                      |             
 | `purchase_price`  | float     | not null,                      |             
 | `purchase_shares` | integer   | not null,                      |                       
@@ -56,20 +56,6 @@
 
 + index on `[:user_id, :company_id]`
 
-## `prices`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `ticker`          | string    | not null, indexed foreign key  |
-| `date`            | date      | not null,                      |                        
-| `start_price`     | float     | not null,                      |             
-| `end_price`       | float     | not null,                      |             
-| `high_price`      | float     | not null, (candle stick graph  |             
-| `low_price`       | float     | not null,     leave for last)  |             
-| `traded_volumn`   | integer   | not null,                      |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ index on `[:ticker]`
+(prices will not be stored in the database, will make api request for price data to other sites.) 
 
 
