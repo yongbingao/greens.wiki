@@ -9,13 +9,13 @@ Greens, a Robinhood clone, is a platform where users can create their own portfo
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (view dashboard and edit watchlist)
 
-### 4. Assets/Stock Detail (06/01/2019, 2 days)
+### 3. Assets/Stock Detail (06/01/2019, 2 days)
   + Have details on the asset/stock (price, date, price change)
   + Graphical representation of the data
   + Option to change the time frame of the data
   + Option buy/sell shares of the stock
 
-### 3. Dashboard + Portfolio (06/03/2019, 2 days)
+### 4. Dashboard + Portfolio (06/03/2019, 2 days)
   + Logged in users can view their dashboard and portfolio 
   + Logged in users can view their watchlist
   + Users can view the overall summary for the day
